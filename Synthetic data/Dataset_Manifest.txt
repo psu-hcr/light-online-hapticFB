@@ -1,0 +1,166 @@
+======================================================================
+   SYNTHETIC 4-TACTOR DATASET GENERATION MANIFEST (N = 30 RUNS)
+======================================================================
+Base Gaussian Noise STD: 10.92 deg
+Perturbation Injection Trial: 270
+Runs per Condition: 30 (Data Seeds: Randomly drawn via OS entropy per run, logged below)
+
+--- Condition: Unperturbed | Trials: 270 | Lapse: 0% | Perturbation: False (+0.0 deg at Trial 270) ---
+  Run 01: Data Seed = 686615064 | File = Unperturbed\Unperturbed_Run_01_Seed_686615064.csv
+  Run 02: Data Seed = 1906657280 | File = Unperturbed\Unperturbed_Run_02_Seed_1906657280.csv
+  Run 03: Data Seed = 1024559336 | File = Unperturbed\Unperturbed_Run_03_Seed_1024559336.csv
+  Run 04: Data Seed = 1531818132 | File = Unperturbed\Unperturbed_Run_04_Seed_1531818132.csv
+  Run 05: Data Seed = 961368378 | File = Unperturbed\Unperturbed_Run_05_Seed_961368378.csv
+  Run 06: Data Seed = 1641781772 | File = Unperturbed\Unperturbed_Run_06_Seed_1641781772.csv
+  Run 07: Data Seed = 235883825 | File = Unperturbed\Unperturbed_Run_07_Seed_235883825.csv
+  Run 08: Data Seed = 1738006757 | File = Unperturbed\Unperturbed_Run_08_Seed_1738006757.csv
+  Run 09: Data Seed = 1677694693 | File = Unperturbed\Unperturbed_Run_09_Seed_1677694693.csv
+  Run 10: Data Seed = 612596679 | File = Unperturbed\Unperturbed_Run_10_Seed_612596679.csv
+  Run 11: Data Seed = 289880317 | File = Unperturbed\Unperturbed_Run_11_Seed_289880317.csv
+  Run 12: Data Seed = 1533205569 | File = Unperturbed\Unperturbed_Run_12_Seed_1533205569.csv
+  Run 13: Data Seed = 444330401 | File = Unperturbed\Unperturbed_Run_13_Seed_444330401.csv
+  Run 14: Data Seed = 1501587357 | File = Unperturbed\Unperturbed_Run_14_Seed_1501587357.csv
+  Run 15: Data Seed = 2056227835 | File = Unperturbed\Unperturbed_Run_15_Seed_2056227835.csv
+  Run 16: Data Seed = 1710766896 | File = Unperturbed\Unperturbed_Run_16_Seed_1710766896.csv
+  Run 17: Data Seed = 146201723 | File = Unperturbed\Unperturbed_Run_17_Seed_146201723.csv
+  Run 18: Data Seed = 1834086700 | File = Unperturbed\Unperturbed_Run_18_Seed_1834086700.csv
+  Run 19: Data Seed = 243564886 | File = Unperturbed\Unperturbed_Run_19_Seed_243564886.csv
+  Run 20: Data Seed = 1637070838 | File = Unperturbed\Unperturbed_Run_20_Seed_1637070838.csv
+  Run 21: Data Seed = 1365958448 | File = Unperturbed\Unperturbed_Run_21_Seed_1365958448.csv
+  Run 22: Data Seed = 19253531 | File = Unperturbed\Unperturbed_Run_22_Seed_19253531.csv
+  Run 23: Data Seed = 12756398 | File = Unperturbed\Unperturbed_Run_23_Seed_12756398.csv
+  Run 24: Data Seed = 1585862314 | File = Unperturbed\Unperturbed_Run_24_Seed_1585862314.csv
+  Run 25: Data Seed = 650874841 | File = Unperturbed\Unperturbed_Run_25_Seed_650874841.csv
+  Run 26: Data Seed = 1334485698 | File = Unperturbed\Unperturbed_Run_26_Seed_1334485698.csv
+  Run 27: Data Seed = 652089906 | File = Unperturbed\Unperturbed_Run_27_Seed_652089906.csv
+  Run 28: Data Seed = 96450097 | File = Unperturbed\Unperturbed_Run_28_Seed_96450097.csv
+  Run 29: Data Seed = 1676514930 | File = Unperturbed\Unperturbed_Run_29_Seed_1676514930.csv
+  Run 30: Data Seed = 1416049066 | File = Unperturbed\Unperturbed_Run_30_Seed_1416049066.csv
+
+--- Condition: Perturbation_25deg | Trials: 540 | Lapse: 0% | Perturbation: True (+25.0 deg at Trial 270) ---
+  Run 01: Data Seed = 681123168 | File = Perturbation_25deg\Perturbation_25deg_Run_01_Seed_681123168.csv
+  Run 02: Data Seed = 2079845928 | File = Perturbation_25deg\Perturbation_25deg_Run_02_Seed_2079845928.csv
+  Run 03: Data Seed = 139987699 | File = Perturbation_25deg\Perturbation_25deg_Run_03_Seed_139987699.csv
+  Run 04: Data Seed = 1650876107 | File = Perturbation_25deg\Perturbation_25deg_Run_04_Seed_1650876107.csv
+  Run 05: Data Seed = 1761892862 | File = Perturbation_25deg\Perturbation_25deg_Run_05_Seed_1761892862.csv
+  Run 06: Data Seed = 1393979985 | File = Perturbation_25deg\Perturbation_25deg_Run_06_Seed_1393979985.csv
+  Run 07: Data Seed = 718054917 | File = Perturbation_25deg\Perturbation_25deg_Run_07_Seed_718054917.csv
+  Run 08: Data Seed = 87515270 | File = Perturbation_25deg\Perturbation_25deg_Run_08_Seed_87515270.csv
+  Run 09: Data Seed = 1465325260 | File = Perturbation_25deg\Perturbation_25deg_Run_09_Seed_1465325260.csv
+  Run 10: Data Seed = 803519479 | File = Perturbation_25deg\Perturbation_25deg_Run_10_Seed_803519479.csv
+  Run 11: Data Seed = 254538178 | File = Perturbation_25deg\Perturbation_25deg_Run_11_Seed_254538178.csv
+  Run 12: Data Seed = 350279021 | File = Perturbation_25deg\Perturbation_25deg_Run_12_Seed_350279021.csv
+  Run 13: Data Seed = 144097725 | File = Perturbation_25deg\Perturbation_25deg_Run_13_Seed_144097725.csv
+  Run 14: Data Seed = 1385970762 | File = Perturbation_25deg\Perturbation_25deg_Run_14_Seed_1385970762.csv
+  Run 15: Data Seed = 545707246 | File = Perturbation_25deg\Perturbation_25deg_Run_15_Seed_545707246.csv
+  Run 16: Data Seed = 1592402880 | File = Perturbation_25deg\Perturbation_25deg_Run_16_Seed_1592402880.csv
+  Run 17: Data Seed = 28714327 | File = Perturbation_25deg\Perturbation_25deg_Run_17_Seed_28714327.csv
+  Run 18: Data Seed = 744773025 | File = Perturbation_25deg\Perturbation_25deg_Run_18_Seed_744773025.csv
+  Run 19: Data Seed = 783410068 | File = Perturbation_25deg\Perturbation_25deg_Run_19_Seed_783410068.csv
+  Run 20: Data Seed = 536630332 | File = Perturbation_25deg\Perturbation_25deg_Run_20_Seed_536630332.csv
+  Run 21: Data Seed = 1967982241 | File = Perturbation_25deg\Perturbation_25deg_Run_21_Seed_1967982241.csv
+  Run 22: Data Seed = 1267129996 | File = Perturbation_25deg\Perturbation_25deg_Run_22_Seed_1267129996.csv
+  Run 23: Data Seed = 1355410607 | File = Perturbation_25deg\Perturbation_25deg_Run_23_Seed_1355410607.csv
+  Run 24: Data Seed = 704948868 | File = Perturbation_25deg\Perturbation_25deg_Run_24_Seed_704948868.csv
+  Run 25: Data Seed = 40001595 | File = Perturbation_25deg\Perturbation_25deg_Run_25_Seed_40001595.csv
+  Run 26: Data Seed = 1437002172 | File = Perturbation_25deg\Perturbation_25deg_Run_26_Seed_1437002172.csv
+  Run 27: Data Seed = 860488043 | File = Perturbation_25deg\Perturbation_25deg_Run_27_Seed_860488043.csv
+  Run 28: Data Seed = 1812289907 | File = Perturbation_25deg\Perturbation_25deg_Run_28_Seed_1812289907.csv
+  Run 29: Data Seed = 64853112 | File = Perturbation_25deg\Perturbation_25deg_Run_29_Seed_64853112.csv
+  Run 30: Data Seed = 1150812497 | File = Perturbation_25deg\Perturbation_25deg_Run_30_Seed_1150812497.csv
+
+--- Condition: Perturbation_45deg | Trials: 540 | Lapse: 0% | Perturbation: True (+45.0 deg at Trial 270) ---
+  Run 01: Data Seed = 294976431 | File = Perturbation_45deg\Perturbation_45deg_Run_01_Seed_294976431.csv
+  Run 02: Data Seed = 1599041613 | File = Perturbation_45deg\Perturbation_45deg_Run_02_Seed_1599041613.csv
+  Run 03: Data Seed = 1924158147 | File = Perturbation_45deg\Perturbation_45deg_Run_03_Seed_1924158147.csv
+  Run 04: Data Seed = 2052891684 | File = Perturbation_45deg\Perturbation_45deg_Run_04_Seed_2052891684.csv
+  Run 05: Data Seed = 2068202411 | File = Perturbation_45deg\Perturbation_45deg_Run_05_Seed_2068202411.csv
+  Run 06: Data Seed = 1351953796 | File = Perturbation_45deg\Perturbation_45deg_Run_06_Seed_1351953796.csv
+  Run 07: Data Seed = 1229067042 | File = Perturbation_45deg\Perturbation_45deg_Run_07_Seed_1229067042.csv
+  Run 08: Data Seed = 775421014 | File = Perturbation_45deg\Perturbation_45deg_Run_08_Seed_775421014.csv
+  Run 09: Data Seed = 1374787064 | File = Perturbation_45deg\Perturbation_45deg_Run_09_Seed_1374787064.csv
+  Run 10: Data Seed = 106326530 | File = Perturbation_45deg\Perturbation_45deg_Run_10_Seed_106326530.csv
+  Run 11: Data Seed = 406702027 | File = Perturbation_45deg\Perturbation_45deg_Run_11_Seed_406702027.csv
+  Run 12: Data Seed = 655200379 | File = Perturbation_45deg\Perturbation_45deg_Run_12_Seed_655200379.csv
+  Run 13: Data Seed = 1914087015 | File = Perturbation_45deg\Perturbation_45deg_Run_13_Seed_1914087015.csv
+  Run 14: Data Seed = 742280715 | File = Perturbation_45deg\Perturbation_45deg_Run_14_Seed_742280715.csv
+  Run 15: Data Seed = 1739155586 | File = Perturbation_45deg\Perturbation_45deg_Run_15_Seed_1739155586.csv
+  Run 16: Data Seed = 1437109503 | File = Perturbation_45deg\Perturbation_45deg_Run_16_Seed_1437109503.csv
+  Run 17: Data Seed = 2024014001 | File = Perturbation_45deg\Perturbation_45deg_Run_17_Seed_2024014001.csv
+  Run 18: Data Seed = 126078602 | File = Perturbation_45deg\Perturbation_45deg_Run_18_Seed_126078602.csv
+  Run 19: Data Seed = 400420963 | File = Perturbation_45deg\Perturbation_45deg_Run_19_Seed_400420963.csv
+  Run 20: Data Seed = 1604092719 | File = Perturbation_45deg\Perturbation_45deg_Run_20_Seed_1604092719.csv
+  Run 21: Data Seed = 1829225232 | File = Perturbation_45deg\Perturbation_45deg_Run_21_Seed_1829225232.csv
+  Run 22: Data Seed = 1257719196 | File = Perturbation_45deg\Perturbation_45deg_Run_22_Seed_1257719196.csv
+  Run 23: Data Seed = 1681946350 | File = Perturbation_45deg\Perturbation_45deg_Run_23_Seed_1681946350.csv
+  Run 24: Data Seed = 1931296222 | File = Perturbation_45deg\Perturbation_45deg_Run_24_Seed_1931296222.csv
+  Run 25: Data Seed = 1721155899 | File = Perturbation_45deg\Perturbation_45deg_Run_25_Seed_1721155899.csv
+  Run 26: Data Seed = 1323538226 | File = Perturbation_45deg\Perturbation_45deg_Run_26_Seed_1323538226.csv
+  Run 27: Data Seed = 1928933594 | File = Perturbation_45deg\Perturbation_45deg_Run_27_Seed_1928933594.csv
+  Run 28: Data Seed = 776261155 | File = Perturbation_45deg\Perturbation_45deg_Run_28_Seed_776261155.csv
+  Run 29: Data Seed = 1340192850 | File = Perturbation_45deg\Perturbation_45deg_Run_29_Seed_1340192850.csv
+  Run 30: Data Seed = 266577968 | File = Perturbation_45deg\Perturbation_45deg_Run_30_Seed_266577968.csv
+
+--- Condition: Perturbation_90deg | Trials: 540 | Lapse: 0% | Perturbation: True (+90.0 deg at Trial 270) ---
+  Run 01: Data Seed = 1652420380 | File = Perturbation_90deg\Perturbation_90deg_Run_01_Seed_1652420380.csv
+  Run 02: Data Seed = 934233269 | File = Perturbation_90deg\Perturbation_90deg_Run_02_Seed_934233269.csv
+  Run 03: Data Seed = 827652141 | File = Perturbation_90deg\Perturbation_90deg_Run_03_Seed_827652141.csv
+  Run 04: Data Seed = 973606868 | File = Perturbation_90deg\Perturbation_90deg_Run_04_Seed_973606868.csv
+  Run 05: Data Seed = 1778911790 | File = Perturbation_90deg\Perturbation_90deg_Run_05_Seed_1778911790.csv
+  Run 06: Data Seed = 1719361271 | File = Perturbation_90deg\Perturbation_90deg_Run_06_Seed_1719361271.csv
+  Run 07: Data Seed = 1043150471 | File = Perturbation_90deg\Perturbation_90deg_Run_07_Seed_1043150471.csv
+  Run 08: Data Seed = 1954392346 | File = Perturbation_90deg\Perturbation_90deg_Run_08_Seed_1954392346.csv
+  Run 09: Data Seed = 1620490984 | File = Perturbation_90deg\Perturbation_90deg_Run_09_Seed_1620490984.csv
+  Run 10: Data Seed = 1835622997 | File = Perturbation_90deg\Perturbation_90deg_Run_10_Seed_1835622997.csv
+  Run 11: Data Seed = 2132005969 | File = Perturbation_90deg\Perturbation_90deg_Run_11_Seed_2132005969.csv
+  Run 12: Data Seed = 498575922 | File = Perturbation_90deg\Perturbation_90deg_Run_12_Seed_498575922.csv
+  Run 13: Data Seed = 435454107 | File = Perturbation_90deg\Perturbation_90deg_Run_13_Seed_435454107.csv
+  Run 14: Data Seed = 1435796522 | File = Perturbation_90deg\Perturbation_90deg_Run_14_Seed_1435796522.csv
+  Run 15: Data Seed = 1969743089 | File = Perturbation_90deg\Perturbation_90deg_Run_15_Seed_1969743089.csv
+  Run 16: Data Seed = 1635105230 | File = Perturbation_90deg\Perturbation_90deg_Run_16_Seed_1635105230.csv
+  Run 17: Data Seed = 523437485 | File = Perturbation_90deg\Perturbation_90deg_Run_17_Seed_523437485.csv
+  Run 18: Data Seed = 710423366 | File = Perturbation_90deg\Perturbation_90deg_Run_18_Seed_710423366.csv
+  Run 19: Data Seed = 1105624830 | File = Perturbation_90deg\Perturbation_90deg_Run_19_Seed_1105624830.csv
+  Run 20: Data Seed = 733652311 | File = Perturbation_90deg\Perturbation_90deg_Run_20_Seed_733652311.csv
+  Run 21: Data Seed = 1205880433 | File = Perturbation_90deg\Perturbation_90deg_Run_21_Seed_1205880433.csv
+  Run 22: Data Seed = 367198023 | File = Perturbation_90deg\Perturbation_90deg_Run_22_Seed_367198023.csv
+  Run 23: Data Seed = 1556297945 | File = Perturbation_90deg\Perturbation_90deg_Run_23_Seed_1556297945.csv
+  Run 24: Data Seed = 1592346436 | File = Perturbation_90deg\Perturbation_90deg_Run_24_Seed_1592346436.csv
+  Run 25: Data Seed = 1454461170 | File = Perturbation_90deg\Perturbation_90deg_Run_25_Seed_1454461170.csv
+  Run 26: Data Seed = 1607897829 | File = Perturbation_90deg\Perturbation_90deg_Run_26_Seed_1607897829.csv
+  Run 27: Data Seed = 1426795741 | File = Perturbation_90deg\Perturbation_90deg_Run_27_Seed_1426795741.csv
+  Run 28: Data Seed = 2090988569 | File = Perturbation_90deg\Perturbation_90deg_Run_28_Seed_2090988569.csv
+  Run 29: Data Seed = 1054145575 | File = Perturbation_90deg\Perturbation_90deg_Run_29_Seed_1054145575.csv
+  Run 30: Data Seed = 1177034468 | File = Perturbation_90deg\Perturbation_90deg_Run_30_Seed_1177034468.csv
+
+--- Condition: Lapse_70pct | Trials: 270 | Lapse: 70% | Perturbation: False (+0.0 deg at Trial 270) ---
+  Run 01: Data Seed = 1324376400 | File = Lapse_70pct\Lapse_70pct_Run_01_Seed_1324376400.csv
+  Run 02: Data Seed = 1736082356 | File = Lapse_70pct\Lapse_70pct_Run_02_Seed_1736082356.csv
+  Run 03: Data Seed = 1703178727 | File = Lapse_70pct\Lapse_70pct_Run_03_Seed_1703178727.csv
+  Run 04: Data Seed = 271570761 | File = Lapse_70pct\Lapse_70pct_Run_04_Seed_271570761.csv
+  Run 05: Data Seed = 2092448639 | File = Lapse_70pct\Lapse_70pct_Run_05_Seed_2092448639.csv
+  Run 06: Data Seed = 624849458 | File = Lapse_70pct\Lapse_70pct_Run_06_Seed_624849458.csv
+  Run 07: Data Seed = 617172386 | File = Lapse_70pct\Lapse_70pct_Run_07_Seed_617172386.csv
+  Run 08: Data Seed = 1908001417 | File = Lapse_70pct\Lapse_70pct_Run_08_Seed_1908001417.csv
+  Run 09: Data Seed = 21797606 | File = Lapse_70pct\Lapse_70pct_Run_09_Seed_21797606.csv
+  Run 10: Data Seed = 1335291703 | File = Lapse_70pct\Lapse_70pct_Run_10_Seed_1335291703.csv
+  Run 11: Data Seed = 22358616 | File = Lapse_70pct\Lapse_70pct_Run_11_Seed_22358616.csv
+  Run 12: Data Seed = 381082010 | File = Lapse_70pct\Lapse_70pct_Run_12_Seed_381082010.csv
+  Run 13: Data Seed = 721576807 | File = Lapse_70pct\Lapse_70pct_Run_13_Seed_721576807.csv
+  Run 14: Data Seed = 1668555371 | File = Lapse_70pct\Lapse_70pct_Run_14_Seed_1668555371.csv
+  Run 15: Data Seed = 1983653074 | File = Lapse_70pct\Lapse_70pct_Run_15_Seed_1983653074.csv
+  Run 16: Data Seed = 1412223321 | File = Lapse_70pct\Lapse_70pct_Run_16_Seed_1412223321.csv
+  Run 17: Data Seed = 184548511 | File = Lapse_70pct\Lapse_70pct_Run_17_Seed_184548511.csv
+  Run 18: Data Seed = 1135137476 | File = Lapse_70pct\Lapse_70pct_Run_18_Seed_1135137476.csv
+  Run 19: Data Seed = 2111733220 | File = Lapse_70pct\Lapse_70pct_Run_19_Seed_2111733220.csv
+  Run 20: Data Seed = 277177826 | File = Lapse_70pct\Lapse_70pct_Run_20_Seed_277177826.csv
+  Run 21: Data Seed = 1786695014 | File = Lapse_70pct\Lapse_70pct_Run_21_Seed_1786695014.csv
+  Run 22: Data Seed = 463750070 | File = Lapse_70pct\Lapse_70pct_Run_22_Seed_463750070.csv
+  Run 23: Data Seed = 784215184 | File = Lapse_70pct\Lapse_70pct_Run_23_Seed_784215184.csv
+  Run 24: Data Seed = 1978385694 | File = Lapse_70pct\Lapse_70pct_Run_24_Seed_1978385694.csv
+  Run 25: Data Seed = 395873656 | File = Lapse_70pct\Lapse_70pct_Run_25_Seed_395873656.csv
+  Run 26: Data Seed = 706803615 | File = Lapse_70pct\Lapse_70pct_Run_26_Seed_706803615.csv
+  Run 27: Data Seed = 2018428334 | File = Lapse_70pct\Lapse_70pct_Run_27_Seed_2018428334.csv
+  Run 28: Data Seed = 493951688 | File = Lapse_70pct\Lapse_70pct_Run_28_Seed_493951688.csv
+  Run 29: Data Seed = 638222183 | File = Lapse_70pct\Lapse_70pct_Run_29_Seed_638222183.csv
+  Run 30: Data Seed = 254113211 | File = Lapse_70pct\Lapse_70pct_Run_30_Seed_254113211.csv
